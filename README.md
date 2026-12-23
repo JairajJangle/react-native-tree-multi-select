@@ -35,7 +35,7 @@ npm install react-native-tree-multi-select
 Dependencies that need to be installed for this library to work:
 
 1. [@shopify/flash-list](https://github.com/Shopify/flash-list)
-3. **Icon Library** (One of the following):
+2. **Icon Library** (One of the following):
    - **For Expo Apps (including Expo Go)**: Expo SDK 55 and older include `@expo/vector-icons`, so no additional setup is needed. Expo SDK 56 and newer do not include it, so add it with `npx expo install @expo/vector-icons`.
    - **For Non-Expo React Native Apps**: Install [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) (`>=7.1.0`) to enable icon support.
    - **Maintained successor of react-native-vector-icons**: Install both [`@react-native-vector-icons/fontawesome`](https://www.npmjs.com/package/@react-native-vector-icons/fontawesome) (expand/collapse icon) and [`@react-native-vector-icons/material-design-icons`](https://www.npmjs.com/package/@react-native-vector-icons/material-design-icons) (built-in checkbox, needs `@futurejj/react-native-checkbox` 1.1.0 or newer). On iOS, add the fonts to `Info.plist` as described in their [setup instructions](https://github.com/oblador/react-native-vector-icons).
@@ -106,10 +106,10 @@ export function TreeViewUsageExample(){
   const onUnselectAllPress = () => treeViewRef.current?.unselectAll?.();
   const onSelectAllFilteredPress = () => treeViewRef.current?.selectAllFiltered?.();
   const onUnselectAllFilteredPress = () => treeViewRef.current?.unselectAllFiltered?.();
-  const selectNodes = (idsToExpand: string[]) => treeViewRef.current?.selectNodes?.(
+  const selectNodes = (idsToSelect: string[]) => treeViewRef.current?.selectNodes?.(
     idsToSelect
   );
-  const unselectNodes = (idsToCollapse: string[]) => treeViewRef.current?.unselectNodes?.(
+  const unselectNodes = (idsToUnselect: string[]) => treeViewRef.current?.unselectNodes?.(
     idsToUnselect
   );
   

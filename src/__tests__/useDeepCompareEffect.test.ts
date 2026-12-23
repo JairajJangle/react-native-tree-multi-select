@@ -30,7 +30,7 @@ describe("useDeepCompareEffect", () => {
         const effect = jest.fn();
 
         const { rerender } = renderHook(
-            ({ deps }) => useDeepCompareEffect(effect, deps),
+            ({ deps }: { deps: any; }) => useDeepCompareEffect(effect, deps),
             { initialProps: { deps: [{ a: 1, b: [2, 3] }] } }
         );
 
@@ -45,7 +45,7 @@ describe("useDeepCompareEffect", () => {
         const effect = jest.fn();
 
         const { rerender } = renderHook(
-            ({ deps }) => useDeepCompareEffect(effect, deps),
+            ({ deps }: { deps: any; }) => useDeepCompareEffect(effect, deps),
             { initialProps: { deps: [{ a: 1 }] } }
         );
 
@@ -74,7 +74,7 @@ describe("useDeepCompareEffect", () => {
         const effect = jest.fn();
 
         const { rerender } = renderHook(
-            ({ deps }) => useDeepCompareEffect(effect, deps),
+            ({ deps }: { deps: any; }) => useDeepCompareEffect(effect, deps),
             { initialProps: { deps: [{ a: 1 }] } }
         );
         expect(effect).toHaveBeenCalledTimes(1);
@@ -93,7 +93,7 @@ describe("useDeepCompareEffect", () => {
         const effect = jest.fn();
 
         const { rerender } = renderHook(
-            ({ deps }) => useDeepCompareEffect(effect, deps),
+            ({ deps }: { deps: any; }) => useDeepCompareEffect(effect, deps),
             { initialProps: { deps: [{ a: 1 }] } }
         );
         rerender({ deps: [{ a: 2 }] });

@@ -1785,7 +1785,7 @@ describe("useDragDrop", () => {
         it("when the flattened list empties mid-drag, then drop calculation is a safe no-op", () => {
             const params = createDefaultParams();
             const { result, rerender } = renderHook(
-                (p) => useDragDrop<string>(p),
+                (p: Parameters<typeof useDragDrop<string>>[0]) => useDragDrop<string>(p),
                 { initialProps: params }
             );
 
@@ -1905,7 +1905,7 @@ describe("useDragDrop", () => {
         it("when the timer fires, then no drag starts", () => {
             const params = createDefaultParams();
             const { result, rerender } = renderHook(
-                (p) => useDragDrop<string>(p),
+                (p: Parameters<typeof useDragDrop<string>>[0]) => useDragDrop<string>(p),
                 { initialProps: params }
             );
 

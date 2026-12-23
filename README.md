@@ -36,8 +36,11 @@ Dependencies that need to be installed for this library to work:
 
 1. [@shopify/flash-list](https://github.com/Shopify/flash-list)
 3. **Icon Library** (One of the following):
-   - **For Expo Apps (including Expo Go)**: No additional setup is needed. This library automatically uses `@expo/vector-icons`, which is included in the Expo SDK.
+   - **For Expo Apps (including Expo Go)**: Expo SDK 55 and older include `@expo/vector-icons`, so no additional setup is needed. Expo SDK 56 and newer do not include it, so add it with `npx expo install @expo/vector-icons`.
    - **For Non-Expo React Native Apps**: Install [react-native-vector-icons](https://github.com/oblador/react-native-vector-icons) (`>=7.1.0`) to enable icon support.
+   - [`@react-native-vector-icons/fontawesome`](https://www.npmjs.com/package/@react-native-vector-icons/fontawesome) is also supported for the expand/collapse icon. The built-in checkbox icons still need one of the two packages above.
+
+   Without an icon library the expand/collapse icon is not rendered and the built-in checkbox shows only an outline.
 
 Make sure to follow the native-related installation instructions for these dependencies if you are using bare workflow.
 

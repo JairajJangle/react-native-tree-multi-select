@@ -1,3 +1,14 @@
+## [3.1.1](https://github.com/JairajJangle/react-native-tree-multi-select/compare/v3.1.0...v3.1.1) (2026-12-23)
+
+### Bug Fixes
+
+* **readme:** correct the select and unselect example ([4d68c64](https://github.com/JairajJangle/react-native-tree-multi-select/commit/4d68c642cb50fba4a9d0b0d8e0fd4fc277f08f79))
+
+### Documentation
+
+* mention React Compiler in the onCheck note ([d071cb4](https://github.com/JairajJangle/react-native-tree-multi-select/commit/d071cb46c2bed30c08d7a601d4db305b08236c6d))
+* recommend useCallback for onCheck and onExpand ([12ad7d7](https://github.com/JairajJangle/react-native-tree-multi-select/commit/12ad7d70ea5a07b3db77c4e611cc652a172e4bb4))
+
 ## [3.1.0](https://github.com/JairajJangle/react-native-tree-multi-select/compare/v3.0.7...v3.1.0) (2026-12-23)
 
 ### Features

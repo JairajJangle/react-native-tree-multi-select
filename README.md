@@ -125,6 +125,13 @@ export function TreeViewUsageExample(){
 }
 ```
 
+> **Note**: If `onCheck` or `onExpand` updates state, wrap it in `useCallback`. Both also run whenever the handler itself changes, so an inline handler that stores the ids re-renders endlessly.
+>
+> ```jsx
+> const [selected, setSelected] = useState([]);
+> const handleCheck = useCallback((checkedIds) => setSelected(checkedIds), []);
+> ```
+
 ### Drag-and-Drop Usage
 
 ```tsx

@@ -10,7 +10,8 @@ module.exports = {
     [
       "@semantic-release/commit-analyzer",
       {
-        preset: "angular",
+        // Same preset as the release notes, so `feat!:` releases a major
+        preset: "conventionalcommits",
         releaseRules: [
           { type: "chore", breaking: true, release: "major" },
           { type: "chore", scope: "breaking", release: "major" },
@@ -42,17 +43,6 @@ module.exports = {
         },
         writerOpts: {
           footerPartial: [
-            "{{#if noteGroups}}",
-            "{{#each noteGroups}}",
-            "",
-            "### {{title}}",
-            "",
-            "{{#each notes}}",
-            "* {{#if commit.scope}}**{{commit.scope}}:** {{/if}}{{text}}",
-            "{{/each}}",
-            "{{/each}}",
-            "",
-            "{{/if}}",
             "{{#if contributors.length}}",
             "",
             "### Contributors",

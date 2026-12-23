@@ -14844,11 +14844,14 @@ __metadata:
     typescript: "npm:^5.9.3"
     zustand: "npm:^5.0.11"
   peerDependencies:
+    "@react-native-vector-icons/fontawesome": "*"
     "@shopify/flash-list": 1.x.x || 2.x.x
     react: ">=18.0.0"
     react-native: "*"
     react-native-vector-icons: "*"
   peerDependenciesMeta:
+    "@react-native-vector-icons/fontawesome":
+      optional: true
     react-native-vector-icons:
       optional: true
   languageName: unknown

@@ -44,11 +44,58 @@ describe("CustomExpandCollapseIcon", () => {
         expect(screen.getByText("caret-right")).toBeTruthy();
     });
 
-    it("given both icon libraries fail, when rendered, then returns null", () => {
+    it("given only @react-native-vector-icons/fontawesome is available, when rendered, then uses it", () => {
         jest.doMock("@expo/vector-icons/FontAwesome", () => {
             throw new Error("Module not found");
         });
         jest.doMock("react-native-vector-icons/FontAwesome", () => {
+            throw new Error("Module not found");
+        }, { virtual: true });
+        jest.doMock("@react-native-vector-icons/fontawesome", () => {
+            const { Text } = require("react-native");
+            return { default: ({ name }: any) => <Text>{`scoped ${name}`}</Text> };
+        }, { virtual: true });
+        const errorSpy = jest.spyOn(console, "error").mockImplementation(() => {});
+
+        const { CustomExpandCollapseIcon } = require("../components/CustomExpandCollapseIcon");
+        render(<CustomExpandCollapseIcon isExpanded={true} />);
+        expect(screen.getByText("scoped caret-down")).toBeTruthy();
+        expect(errorSpy).not.toHaveBeenCalledWith(
+            expect.stringContaining("No FontAwesome icon library found")
+        );
+    });
+
+    it.each([
+        ["@expo/vector-icons/FontAwesome", "react-native-vector-icons/FontAwesome"],
+        ["react-native-vector-icons/FontAwesome", "@expo/vector-icons/FontAwesome"],
+    ])("given %s and the scoped package are available, when rendered, then the scoped package is not loaded", (installed, missing) => {
+        const loadScopedPackage = jest.fn();
+        jest.doMock(missing, () => {
+            throw new Error("Module not found");
+        }, { virtual: true });
+        jest.doMock(installed, () => {
+            const { Text } = require("react-native");
+            return { default: ({ name }: any) => <Text>{`first ${name}`}</Text> };
+        }, { virtual: true });
+        jest.doMock("@react-native-vector-icons/fontawesome", () => {
+            loadScopedPackage();
+            return { default: () => null };
+        }, { virtual: true });
+
+        const { CustomExpandCollapseIcon } = require("../components/CustomExpandCollapseIcon");
+        render(<CustomExpandCollapseIcon isExpanded={false} />);
+        expect(screen.getByText("first caret-right")).toBeTruthy();
+        expect(loadScopedPackage).not.toHaveBeenCalled();
+    });
+
+    it("given every icon library fails, when rendered, then returns null", () => {
+        jest.doMock("@expo/vector-icons/FontAwesome", () => {
+            throw new Error("Module not found");
+        });
+        jest.doMock("react-native-vector-icons/FontAwesome", () => {
+            throw new Error("Module not found");
+        }, { virtual: true });
+        jest.doMock("@react-native-vector-icons/fontawesome", () => {
             throw new Error("Module not found");
         }, { virtual: true });
 

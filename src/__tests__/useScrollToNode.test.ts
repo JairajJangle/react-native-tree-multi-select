@@ -89,7 +89,7 @@ describe("useScrollToNode", () => {
         });
 
         const { rerender } = renderHook(
-            (p) => useScrollToNode<string>(p),
+            (p: Parameters<typeof useScrollToNode<string>>[0]) => useScrollToNode<string>(p),
             { initialProps: props }
         );
 
@@ -147,7 +147,7 @@ describe("useScrollToNode", () => {
         const props = makeProps({ flashListRef });
 
         const { rerender } = renderHook(
-            (p) => useScrollToNode<string>(p),
+            (p: Parameters<typeof useScrollToNode<string>>[0]) => useScrollToNode<string>(p),
             { initialProps: props }
         );
 
@@ -185,7 +185,7 @@ describe("useScrollToNode", () => {
         const props = makeProps({ flattenedFilteredNodes: flatNodes, flashListRef });
 
         const { rerender } = renderHook(
-            (p) => useScrollToNode<string>(p),
+            (p: Parameters<typeof useScrollToNode<string>>[0]) => useScrollToNode<string>(p),
             { initialProps: props }
         );
 
@@ -225,7 +225,7 @@ describe("useScrollToNode", () => {
         });
 
         const { rerender } = renderHook(
-            (p) => useScrollToNode<string>(p),
+            (p: Parameters<typeof useScrollToNode<string>>[0]) => useScrollToNode<string>(p),
             { initialProps: props }
         );
 
@@ -250,7 +250,7 @@ describe("useScrollToNode", () => {
         const props = makeProps({ flattenedFilteredNodes: flatNodes, flashListRef });
 
         const { rerender } = renderHook(
-            (p) => useScrollToNode<string>(p),
+            (p: Parameters<typeof useScrollToNode<string>>[0]) => useScrollToNode<string>(p),
             { initialProps: props }
         );
 

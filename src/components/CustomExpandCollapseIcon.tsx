@@ -1,7 +1,9 @@
 import { memo } from "react";
 import { type ExpandIconProps } from "../types/treeView.types";
 
-// Function to dynamically load FontAwesomeIcon from either Expo or React Native
+// Loads FontAwesome from the first icon package that is installed.
+// Each require needs a literal path and its own try block: Metro treats a missing
+// module as optional only in that form.
 function loadFontAwesomeIcon() {
     try {
         return require("@expo/vector-icons/FontAwesome").default;
@@ -9,10 +11,14 @@ function loadFontAwesomeIcon() {
         try {
             return require("react-native-vector-icons/FontAwesome").default;
         } catch (error) {
-            console.error(
-                "No FontAwesome icon library found. Please install either @expo/vector-icons or react-native-vector-icons"
-            );
-            return null;
+            try {
+                return require("@react-native-vector-icons/fontawesome").default;
+            } catch (scopedPackageError) {
+                console.error(
+                    "No FontAwesome icon library found. Please install either @expo/vector-icons, @react-native-vector-icons/fontawesome or react-native-vector-icons"
+                );
+                return null;
+            }
         }
     }
 }

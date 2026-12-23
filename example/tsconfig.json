@@ -3,7 +3,9 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "react-native-tree-multi-select": ["../src/index"]
+      "react-native-tree-multi-select": ["../src/index"],
+      "react": ["../node_modules/@types/react"],
+      "react/*": ["../node_modules/@types/react/*"]
     }
   },
   "include": ["src/**/*", "src/types/**/*"],

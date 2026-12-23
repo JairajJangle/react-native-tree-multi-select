@@ -1,7 +1,7 @@
 import { memo } from "react";
 import { TouchableOpacity, View, Text, StyleSheet } from "react-native";
 import { type NodeRowProps } from "react-native-tree-multi-select";
-import Icon from "react-native-vector-icons/FontAwesome";
+import Icon from "@expo/vector-icons/FontAwesome";
 
 export const CustomNodeRowView = memo(_CustomNodeRowView) as typeof _CustomNodeRowView;
 

@@ -13,11 +13,11 @@ This project is a monorepo managed using [Yarn Workspaces](https://yarnpkg.com/f
 
 To get started with the project, follow these steps:
 
-1. **Ensure Node.js is installed**: Use Node.js 22.12.0 or higher (as specified in `.nvmrc`). Install via [nvm](https://github.com/nvm-sh/nvm) if needed:
+1. **Ensure Node.js is installed**: Use Node.js 24.24.0 or higher (as specified in `.nvmrc`). Install via [nvm](https://github.com/nvm-sh/nvm) if needed:
 
    ```sh
-   nvm install 22.12.0
-   nvm use 22.12.0
+   nvm install 24.24.0
+   nvm use 24.24.0
    ```
 
 2. **Enable Corepack**: Yarn 4.9.2 is managed via Corepack, included with Node.js. Enable it to ensure the correct Yarn version:

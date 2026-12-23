@@ -1,3 +1,38 @@
+## [3.1.0](https://github.com/JairajJangle/react-native-tree-multi-select/compare/v3.0.7...v3.1.0) (2026-12-23)
+
+### Features
+
+* load the expand icon from @react-native-vector-icons/fontawesome ([c7c2a3a](https://github.com/JairajJangle/react-native-tree-multi-select/commit/c7c2a3a84a4d6b1da83cfaad0a22e60f3ee8526a))
+
+### Documentation
+
+* **changelog:** add missing notes for the latest release ([63bc4e1](https://github.com/JairajJangle/react-native-tree-multi-select/commit/63bc4e1821dd21fdde36ec9f231b764a9daa4ea6))
+* list both scoped icon packages ([f554ecd](https://github.com/JairajJangle/react-native-tree-multi-select/commit/f554ecda543a60c64d7cdd63b752f7b3a9493972))
+* update icon library requirements for expo 56 and newer ([972d1cc](https://github.com/JairajJangle/react-native-tree-multi-select/commit/972d1cc5f3914fe10b3711c307705022d6550d55))
+
+### Build System
+
+* **deps:** patch fast-uri advisories via lockfile refresh ([1ba2571](https://github.com/JairajJangle/react-native-tree-multi-select/commit/1ba25715ad89b759dc2f32c9057f8890a53f2f50))
+
+### Miscellaneous Chores
+
+* **deps:** bump @react-navigation/core to 7.25.3 ([e14008b](https://github.com/JairajJangle/react-native-tree-multi-select/commit/e14008bdf5d0a204dbcd5ff2815f73ef52d340d0))
+* **deps:** bump cross-spawn, terser and ws ([ad7e3c2](https://github.com/JairajJangle/react-native-tree-multi-select/commit/ad7e3c24b71028b1de783ea63f24ff5018bec17c))
+* **deps:** bump postcss-selector-parser and semver ([a6d2614](https://github.com/JairajJangle/react-native-tree-multi-select/commit/a6d26141e0c8c8b595e68eb69ac793e8b4b2e0da))
+* **deps:** bump release-it to 21 and node to 24.24.0 ([246a2f7](https://github.com/JairajJangle/react-native-tree-multi-select/commit/246a2f7234bdc86c1e911e814653489bb00ccfd3))
+* **deps:** bump vulnerable transitive deps ([f28db2d](https://github.com/JairajJangle/react-native-tree-multi-select/commit/f28db2d2519c2e95c7a9dbeace0f8fe1aa44b094))
+* **example:** upgrade to expo 58 and react native 0.88 ([a0fbc09](https://github.com/JairajJangle/react-native-tree-multi-select/commit/a0fbc0971893e6603a04ed41bda9206d21d544eb))
+
+### Continuous Integration
+
+* release a major for breaking commits ([f0e0c69](https://github.com/JairajJangle/react-native-tree-multi-select/commit/f0e0c69992557a4fe2ee7fe33c2ad26ca1b8c341))
+* **release:** list every commit type in release notes ([53b54b7](https://github.com/JairajJangle/react-native-tree-multi-select/commit/53b54b7a7c09bb94d44efd891427224b2fbcf0fe))
+* **release:** stop publishing releases for chore(deps) commits ([d7c99ac](https://github.com/JairajJangle/react-native-tree-multi-select/commit/d7c99ac64df06c8da3ed8dc8bf2c7c87c37dabb3))
+
+### Tests
+
+* move to react native testing library 13 ([47f78a4](https://github.com/JairajJangle/react-native-tree-multi-select/commit/47f78a45e4255af6af271282eed8e57bdb83a995))
+
 ## [3.0.7](https://github.com/JairajJangle/react-native-tree-multi-select/compare/v3.0.6...v3.0.7) (2026-10-25)
 
 ### Miscellaneous Chores
